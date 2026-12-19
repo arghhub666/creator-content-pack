@@ -1,5 +1,7 @@
 # Creator Content Pack
 
+[![CI](https://github.com/arghhub666/creator-content-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/creator-content-pack/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/creator-content-pack)
+
 A free skill pack for AI agents, for short-form content creators. Four skills in one pack:
 
 - **Content Repurposing Planner** - turn one video, article, podcast episode, or live stream into a week of smaller posts, each with its own hook and a tracker so nothing repeats.
@@ -12,3 +14,25 @@ Two skills include small standard-library Python checker scripts, so timing and 
 Every skill in this pack is also available free on its own. The pack is for creators who want all four in one install.
 
 Get the pack on Agensi: https://agensi.io/skills/creator-content-pack
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `narration-timing-calculator/SKILL.md`
+- `narration-timing-calculator/scripts/timing.py`
+- `safe-zone-text-layout-checker/SKILL.md`
+- `safe-zone-text-layout-checker/references/platform-zones.md`
+- `safe-zone-text-layout-checker/scripts/check_layout.py`
+- `comment-reply-helper/SKILL.md`
+- `comment-reply-helper/references/reply-patterns.md`
+- `content-repurposing-planner/SKILL.md`
+- `content-repurposing-planner/references/formats.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/creator-content-pack
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
